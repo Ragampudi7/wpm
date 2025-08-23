@@ -1,0 +1,14 @@
+extends layout
+
+block content
+  h1 Report a New Maintenance Issue
+  form
+    label(for="location") Location:
+    br
+    input(type="text" name="location" placeholder="e.g., Terminal 1, Gate A5")
+    br
+    label(for="description") Description:
+    br
+    textarea(name="description" rows="4" placeholder="Describe the issue...")
+    br
+    button(type="submit") Submit Report
